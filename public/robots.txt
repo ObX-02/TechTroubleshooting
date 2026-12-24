@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace techtroubleshooting.example with your real domain once live
+Sitemap: https://techtroubleshooting.example/sitemap.xml

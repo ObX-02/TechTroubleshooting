@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger",
+  "description": "Independent personal finance journal with long-form investing guides, budgeting frameworks, tax planning articles, and free interactive calculators built for clarity and organic search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
